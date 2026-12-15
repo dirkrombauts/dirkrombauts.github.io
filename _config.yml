@@ -1,0 +1,8 @@
+# Files that should not be published
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - Readme.txt
+  - changelog.txt
+  - forms/Readme.txt
+  - assets/scss

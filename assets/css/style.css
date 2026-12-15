@@ -277,6 +277,13 @@ h6 {
   }
 }
 
+/* Keep the hero text clear of the fixed 300px sidebar */
+@media (min-width: 1200px) {
+  #hero {
+    padding-left: 300px;
+  }
+}
+
 @media (max-width: 768px) {
   #hero h1 {
     font-size: 28px;
