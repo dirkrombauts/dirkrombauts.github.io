@@ -6,3 +6,6 @@ exclude:
   - changelog.txt
   - forms/Readme.txt
   - assets/scss
+  - index_old.html
+  - deine-homepage/index_old.html
+  - deine-homepage/index_en_old.html
